@@ -21,7 +21,7 @@
     "deep-equal": "^2.2.3"
   },
   "peerDependencies": {
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   },
   "peerDependenciesMeta": {
     "vitest": {
@@ -41,6 +41,6 @@
     "eslint-plugin-no-instanceof": "^1.0.1",
     "eslint-plugin-prettier": "^4.2.1",
     "prettier": "^3.6.1",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   }
 }
